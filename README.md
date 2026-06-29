@@ -16,7 +16,6 @@ I'm a Junior Cybersecurity Specialist with a passion for making the internet saf
 
 - Focused on **AI-powered security**, **malware analysis**, and **ethical hacking**
 - Thesis: *Quantum Computing's Impact on RSA Encryption*
-- Based in Europe
 
 ---
 
