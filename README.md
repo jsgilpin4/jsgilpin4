@@ -1,77 +1,47 @@
-<h1 align="center">Hey, I'm Joel Gilpin</h1>
-<h3 align="center">Cybersecurity Specialist · Ethical Hacker · AI Security Researcher</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <img alt="Terminal: whoami prints Joel Gilpin, cybersecurity specialist, ethical hacker and AI security researcher" src="assets/terminal-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://www.joelgilpin.com" target="_blank"><img src="https://img.shields.io/badge/Portfolio-joelgilpin.com-0a0a0a?style=flat-square&logo=firefox&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/joelgilpin/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Joel%20Gilpin-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://github.com/jsgilpin4" target="_blank"><img src="https://img.shields.io/badge/GitHub-jsgilpin4-181717?style=flat-square&logo=github&logoColor=white"/></a>
-  <a href="mailto:joel.gilpin.4@gmail.com"><img src="https://img.shields.io/badge/Email-joel.gilpin.4@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+hey, I'm Joel. I break things on purpose so they don't get broken by accident. I work across **penetration testing**, **malware analysis** and **AI-driven security tooling**, and I'm doing an **MSc in Cybersecurity and Networks** at Queensland University of Technology after a **BSc (Hons) in Computer Science and Cybersecurity** at Webster University (GPA 3.8/4.0).
+
+My thesis looked at what quantum computing means for RSA. Most of what I build sits where machine learning meets defence: models that spot malware, bots that answer security questions, and traps that log attackers in real time.
+
+**[joelgilpin.com](https://www.joelgilpin.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/joelgilpin/)** &nbsp;·&nbsp; **[Email](mailto:joel.gilpin.4@gmail.com)**
+
+<br>
+
+### Things I've built
+
+<p>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-malware-dark.svg"><img alt="AI-Powered Malware Detection: ML model classifying benign vs. malicious files with a React + Django dashboard" src="assets/tile-malware-light.svg" width="49%"></picture></a>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-chatbot-dark.svg"><img alt="Linux Security Chatbot: Telegram bot using Llama 3.1, LangChain and RAG" src="assets/tile-chatbot-light.svg" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-honeypot-dark.svg"><img alt="Honeypot + Live Dashboard: honeypot logging live attacks with D3.js visualisations" src="assets/tile-honeypot-light.svg" width="49%"></picture></a>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sandbox-dark.svg"><img alt="Malware Analysis Sandbox: Dockerised lab with Suricata IDS and YARA" src="assets/tile-sandbox-light.svg" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-cryptoguard-dark.svg"><img alt="CryptoGuard: blockchain security audit tool with automated smart-contract vulnerability detection" src="assets/tile-cryptoguard-light.svg" width="49%"></picture></a>
+  <a href="https://www.joelgilpin.com/projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-scraper-dark.svg"><img alt="Stock Market Scraper: real-time financial data collection and analysis" src="assets/tile-scraper-light.svg" width="49%"></picture></a>
 </p>
 
----
+<sub>All 10 projects live at <a href="https://www.joelgilpin.com/projects">joelgilpin.com/projects</a>.</sub>
 
-### About Me
+### What I mostly work with
 
-I'm a Junior Cybersecurity Specialist with a passion for making the internet safer through penetration testing, threat analysis, and AI-driven security tooling. Currently pursuing an **MSc in Cybersecurity and Networks** at Queensland University of Technology (Brisbane), following a **BSc (Hons) in Computer Science and Cybersecurity** from Webster University Geneva (GPA 3.8/4.0).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Tech stack: Python, C++, Bash, PowerShell; Burp Suite, Wireshark, Nmap, Nessus, Suricata, YARA; TensorFlow, LangChain, React, Django, Docker, Linux" src="assets/stack-light.svg" width="100%">
+</picture>
 
-- Focused on **AI-powered security**, **malware analysis**, and **ethical hacking**
-- Thesis: *Quantum Computing's Impact on RSA Encryption*
-
----
-
-### Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-**Security Tools**
-
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
-![Nessus](https://img.shields.io/badge/Nessus-00B388?style=flat-square&logoColor=white)
-
-**Frameworks & Infrastructure**
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logoColor=white)
-
----
-
-
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [AI-Powered Malware Detection](https://www.joelgilpin.com/projects) | ML model classifying benign vs. malicious files with a React + Django dashboard | Python, TensorFlow, React, Django |
-| [Linux Security Chatbot](https://www.joelgilpin.com/projects) | Telegram bot using Llama 3.1 + LangChain + RAG for Linux/security guidance | Python, LangChain, ChromaDB, Llama 3.1 |
-| [Honeypot + Real-Time Dashboard](https://www.joelgilpin.com/projects) | Honeypot server logging live attacks with D3.js visualizations | Python, React, D3.js |
-| [Malware Analysis Sandbox](https://www.joelgilpin.com/projects) | Dockerized lab running suspicious files in isolation with Suricata IDS + YARA | Docker, Suricata, ELK Stack, Python |
-| [CryptoGuard](https://www.joelgilpin.com/projects) | Blockchain security audit tool with automated smart contract vulnerability detection | Blockchain, Web3, Python |
-| [Stock Market Web Scraper](https://www.joelgilpin.com/projects) | Real-time financial data collection and analysis tool | Python, Web Scraping |
-
-> See all 10 projects at [joelgilpin.com/projects](https://www.joelgilpin.com/projects)
-
----
-
-### GitHub Stats
+### This week, as a security report
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jsgilpin4&show_icons=true&theme=dark&hide_border=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jsgilpin4&layout=compact&theme=dark&hide_border=true" height="150"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/report-dark.svg">
+    <img alt="This week's GitHub activity drawn as a security report" src="assets/report-light.svg" width="460">
+  </picture>
 </p>
 
----
-
-<p align="center">
-  <i>Open to consulting, CTF collaborations, and security research opportunities.</i><br/>
-  <a href="https://www.joelgilpin.com/contact">Get in touch</a>
-</p>
+<p align="center"><sub>Open to consulting, CTF collaborations and security research &nbsp;·&nbsp; <a href="https://www.joelgilpin.com/contact">get in touch</a> &nbsp;·&nbsp; every graphic here is a hand-rolled SVG, refreshed daily by <a href="scripts/generate.mjs">one Node script</a></sub></p>
