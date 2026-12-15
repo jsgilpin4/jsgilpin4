@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <img alt="Terminal: whoami prints Joel Gilpin, cybersecurity specialist, ethical hacker and AI security researcher" src="assets/terminal-light.svg" width="100%">
+  <img alt="Terminal: whoami prints Joel Gilpin, cybersecurity specialist" src="assets/terminal-light.svg" width="100%">
 </picture>
 
 hey, I'm Joel. I break things on purpose so they don't get broken by accident. I work across **penetration testing**, **malware analysis** and **AI-driven security tooling**, and I'm doing an **MSc in Cybersecurity and Networks** at Queensland University of Technology after a **BSc (Hons) in Computer Science and Cybersecurity** at Webster University (GPA 3.8/4.0).
