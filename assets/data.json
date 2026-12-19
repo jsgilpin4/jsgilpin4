@@ -8,10 +8,6 @@
   "topLanguage": "Python",
   "perDay": [
     {
-      "day": "Sat",
-      "n": 0
-    },
-    {
       "day": "Sun",
       "n": 0
     },
@@ -34,9 +30,13 @@
     {
       "day": "Fri",
       "n": 0
+    },
+    {
+      "day": "Sat",
+      "n": 0
     }
   ],
-  "from": "12 Dec",
-  "to": "18 Dec",
-  "generated": "2026-12-18"
+  "from": "13 Dec",
+  "to": "19 Dec",
+  "generated": "2026-12-19"
 }
